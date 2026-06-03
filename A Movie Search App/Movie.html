@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Movie.css">
+    <title>Movie Search App</title>
+</head>
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>Movie Search App</h1>
+            <p>
+                Discover and explore your favorite movies like never before with our
+                intuitive Movie Search App, your ultimate cinematic companion.
+            </p>
+        </header>
+
+        <!-- Search Box -->
+        <div class="search-container">
+            <input
+                type="text"
+                id="movie-name"
+                placeholder="Search Movie..."
+            >
+            <button id="search-btn">Search</button>
+        </div>
+
+        <!-- Movie Card -->
+        <section class="movie-card">
+
+            <!-- Poster -->
+            <div class="poster">
+                <img id="movie-poster" src="" alt="Movie Poster">
+            </div>
+
+            <!-- Movie Details -->
+            <div class="movie-details">
+
+                <h2 id="movie-title">Iron Man</h2>
+
+                <div class="rating">
+                    ⭐ <span id="movie-rating">7.9</span>
+                </div>
+
+                <div class="movie-info">
+                    <span id="movie-certificate">PG-13</span>
+                    <span id="movie-year">2008</span>
+                    <span id="movie-runtime">126 min</span>
+                </div>
+
+                <div class="genre">
+                    <span>Action</span>
+                    <span>Adventure</span>
+                    <span>Sci-Fi</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Plot -->
+        <section class="plot-section">
+            <h3>Plot</h3>
+            <p id="movie-plot">
+                Movie plot will appear here...
+            </p>
+        </section>
+
+        <!-- Cast -->
+        <section class="cast-section">
+            <h3>Cast</h3>
+            <p id="movie-cast">
+                Cast information will appear here...
+            </p>
+        </section>
+
+    </main>
+    <script src="Movie.js"></script>
+
+</body>
+</html>
