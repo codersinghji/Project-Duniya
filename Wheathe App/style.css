@@ -1,0 +1,447 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    background:linear-gradient(135deg,#4b0d0d,#7b1e1e);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:20px;
+
+    transition:.4s;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:100%;
+    max-width:700px;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+
+    transition:.4s;
+
+}
+
+/* ===========================
+   HEADING
+=========================== */
+
+h1{
+
+    text-align:center;
+
+    color:#333;
+
+    margin-bottom:30px;
+
+    font-size:40px;
+
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+
+.search-box{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    padding:15px;
+
+    border:2px solid #4CAF50;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    outline:none;
+
+}
+
+.search-box input:focus{
+
+    border-color:#2196F3;
+
+}
+
+.search-box button{
+
+    padding:15px 25px;
+
+    border:none;
+
+    background:#4CAF50;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.search-box button:hover{
+
+    background:#2e8b57;
+
+}
+
+/* ===========================
+   ACTION BUTTONS
+=========================== */
+
+.action-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+}
+
+.action-buttons button{
+
+    flex:1;
+
+    padding:14px;
+
+    border:none;
+
+    background:#2196F3;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.action-buttons button:hover{
+
+    background:#1976D2;
+
+}
+
+/* ===========================
+   LOADING
+=========================== */
+
+#loading{
+
+    text-align:center;
+
+    color:#ff9800;
+
+    font-size:18px;
+
+    margin-bottom:10px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   ERROR
+=========================== */
+
+#error-message{
+
+    text-align:center;
+
+    color:red;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================
+   WEATHER CARD
+=========================== */
+
+.weather-card{
+
+    display:none;
+
+    text-align:center;
+
+}
+
+.weather-card img{
+
+    width:120px;
+
+    height:120px;
+
+    margin-bottom:10px;
+
+}
+
+.weather-card h2{
+
+    font-size:32px;
+
+    margin-bottom:20px;
+
+    color:#333;
+
+}
+
+/* ===========================
+   WEATHER INFO
+=========================== */
+
+.info{
+
+    max-width:400px;
+
+    margin:auto;
+
+    text-align:left;
+
+}
+
+.info p{
+
+    padding:15px;
+
+    margin-bottom:12px;
+
+    background:#f7f7f7;
+
+    border-radius:10px;
+
+    font-size:19px;
+
+}
+
+.info span{
+
+    color:#2196F3;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   RECENT SEARCHES
+=========================== */
+
+.recent-searches{
+
+    margin-top:30px;
+
+}
+
+.recent-searches h3{
+
+    margin-bottom:15px;
+
+    color:#333;
+
+}
+
+#recent-list{
+
+    list-style:none;
+
+}
+
+#recent-list li{
+
+    background:#eeeeee;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    margin-bottom:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#recent-list li:hover{
+
+    background:#dcdcdc;
+
+}
+
+/* ===========================
+   DARK MODE
+=========================== */
+
+body.dark{
+
+    background:#121212;
+
+}
+
+body.dark .container{
+
+    background:#1f1f1f;
+
+    color:white;
+
+}
+
+body.dark h1{
+
+    color:white;
+
+}
+
+body.dark .weather-card h2{
+
+    color:white;
+
+}
+
+body.dark .info p{
+
+    background:#2d2d2d;
+
+}
+
+body.dark #recent-list li{
+
+    background:#2d2d2d;
+
+    color:white;
+
+}
+
+body.dark #recent-list li:hover{
+
+    background:#444;
+
+}
+
+body.dark input{
+
+    background:#2d2d2d;
+
+    color:white;
+
+    border-color:#666;
+
+}
+
+body.dark input::placeholder{
+
+    color:#bbb;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .container{
+
+        padding:25px;
+
+    }
+
+    h1{
+
+        font-size:32px;
+
+    }
+
+    .search-box{
+
+        flex-direction:column;
+
+    }
+
+    .search-box button{
+
+        width:100%;
+
+    }
+
+    .action-buttons{
+
+        flex-direction:column;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    h1{
+
+        font-size:28px;
+
+    }
+
+    .info p{
+
+        font-size:17px;
+
+    }
+
+    .weather-card img{
+
+        width:100px;
+
+        height:100px;
+
+    }
+
+}
+

@@ -3,11 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> 🌦️ Weather App Roadmap </title>
+    <title>🌦️ Weather App</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-         
-            
+
+    <main class="container">
+
+        <header>
+            <h1>🌦️ Weather App</h1>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Enter city name..."
+                >
+
+                <button id="search-btn">
+                    Search
+                </button>
+
+            </div>
+
+            <div class="action-buttons">
+
+                <button id="location-btn">
+                    📍 Current Location
+                </button>
+
+                <button id="theme-btn">
+                    🌙 Dark Mode
+                </button>
+
+            </div>
+
+            <!-- Loading -->
+            <p id="loading"></p>
+
+            <!-- Error -->
+            <p id="error-message"></p>
+
+        </section>
+
+        <!-- Weather Card -->
+        <section class="weather-card">
+
+            <img
+                id="weather-icon"
+                src=""
+                alt="Weather Icon"
+            >
+
+            <h2 id="city-name">City</h2>
+
+            <div class="info">
+
+                <p>
+                    <strong>🌡 Temperature :</strong>
+                    <span id="temp">--</span>
+                </p>
+
+                <p>
+                    <strong>💧 Humidity :</strong>
+                    <span id="humidity">--</span>
+                </p>
+
+                <p>
+                    <strong>🌬 Wind Speed :</strong>
+                    <span id="wind">--</span>
+                </p>
+
+                <p>
+                    <strong>☁ Description :</strong>
+                    <span id="description">--</span>
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Recent Searches -->
+        <section class="recent-searches">
+
+            <h3>🕒 Recent Searches</h3>
+
+            <ul id="recent-list">
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
 
 </body>
 </html>
